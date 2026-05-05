@@ -186,6 +186,16 @@ The app will be available at `http://localhost:3000`.
 - **Storage**: 50 GB SSD (for datasets, embeddings, FAISS index)
 - **GPU**: Optional (accelerates embedding generation)
 
+## Sample Images of UI
+Dashboard image
+<img width="532" height="240" alt="image" src="https://github.com/user-attachments/assets/f48d9c73-53ea-4c66-9e37-ccf74b26cfbe" />
+
+
+Generated Knowledge graph image
+<img width="475" height="312" alt="image" src="https://github.com/user-attachments/assets/729b653b-6e13-424b-b555-d3ddc00bbfa4" />
+
+
+
 ---
 
 ## 📁 Project Structure
