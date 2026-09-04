@@ -3,6 +3,10 @@
 
 An **Agentic Framework** for solving arithmetic word problems using Retrieval-Augmented Generation (RAG), Knowledge Graphs, and Large Language Models.
 
+## 📄 Project Report
+
+👉 [View Project Report](https://drive.google.com/file/d/1ErHRPVciQgX3fo7Mq6PAhGSdloI2ZZc6/view?usp=sharing)
+
 ---
 
 ## Overview
